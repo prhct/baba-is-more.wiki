@@ -1,0 +1,2 @@
+Welcome to the baba-is-more wiki!
+Baba is more is a baba is you levelpack, including most levels in baba is you, the museum and new adventures and over 300 extra levels.804/27/20 is 100%. It also suits for who haven't played baba is you before.
